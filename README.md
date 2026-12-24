@@ -14,7 +14,6 @@
 
 ### About me
 
-- Coding since 2023, on GitHub since 2025
 - Focused on web security, Linux and CTFs
 - Currently working through the authentication path on PortSwigger Web Security Academy
 - Building my own security tools to understand how things work underneath
