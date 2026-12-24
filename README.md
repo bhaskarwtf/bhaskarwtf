@@ -15,7 +15,7 @@
 ### About me
 
 - Focused on web security, Linux and CTFs
-- Currently working through the authentication path on PortSwigger Web Security Academy
+- Currently working through the  PortSwigger Web Security Academy
 - Building my own security tools to understand how things work underneath
 
 ### Toolbox
